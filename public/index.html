@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Loja digital com produtos para Discord, Roblox e arte.">
+  <title>Minha Loja</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/">minha<span>loja</span></a>
+    <nav><a href="#produtos">Produtos</a><a class="cart-button" href="#produtos">Ver produtos</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy"><p class="eyebrow">BEM-VINDO À LOJA</p><h1>Produtos digitais<br><span>com entrega simples.</span></h1><p>Escolha seu produto e veja as informações antes de comprar.</p><a class="primary" href="#produtos">Ver produtos</a></div>
+      <div class="hero-card"><span>LOJA DIGITAL</span><strong>Seu próximo<br>projeto começa aqui.</strong><small>Discord · Roblox · Arte</small></div>
+    </section>
+    <section class="stats" aria-label="Resumo da loja">
+      <div><strong id="sales">—</strong><span>VENDAS</span></div><div><strong id="product-count">—</strong><span>PRODUTOS</span></div><div><strong id="stock">—</strong><span>EM ESTOQUE</span></div>
+    </section>
+    <section class="catalog" id="produtos"><div class="section-title"><div><p class="eyebrow">ESCOLHA O SEU</p><h2>Produtos</h2></div><p id="notice" role="status"></p></div><div id="products" class="products-grid"></div></section>
+  </main>
+  <footer><a class="brand" href="/">minha<span>loja</span></a><p>Pagamento Pix pela Efí. A entrega é liberada após a confirmação do pagamento.</p></footer>
+  <dialog id="checkout">
+    <button id="close-dialog" class="close" aria-label="Fechar">×</button><p class="eyebrow">CHECKOUT PIX</p><h2 id="checkout-title">Finalizar pedido</h2><div id="checkout-content"></div>
+  </dialog>
+</body>
+</html>

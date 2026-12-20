@@ -1,0 +1,14 @@
+{
+  "name": "minha-loja",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:init:local": "wrangler d1 execute minha-loja-db --local --file=./schema.sql",
+    "db:init:remote": "wrangler d1 execute minha-loja-db --remote --file=./schema.sql"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
