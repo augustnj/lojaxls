@@ -11,7 +11,7 @@
     {
       "binding": "DB",
       "database_name": "minha-loja-db",
-      "database_id": "COLOQUE_AQUI_O_ID_DO_D1"
+      "database_id": "8e36f1a2-a94d-4f4d-b980-22c76b84d987"
     }
   ],
   "triggers": {
